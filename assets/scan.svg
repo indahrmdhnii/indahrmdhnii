@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t">
-<title id="t">Indah Ramadhani scanned as a glowing pink dot-matrix portrait, with a terminal-style profile: Business Analyst and BizDev, data to business insight, gamification side quest, based in Indonesia, open to opportunities.</title>
+<title id="t">Indah Ramadhani scanned as a glowing pink dot-matrix portrait, next to a terminal scan log: face detected, curious, analytical and playful, turns messy data into clear decisions, makes everything a little game, result: friend found.</title>
 <!-- © 2026 Indah Ramadhani -->
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0A12"/><stop offset="1" stop-color="#0E0509"/></linearGradient>
@@ -14,6 +14,7 @@
 <style>
 .k{font:500 12.5px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FFE3EE;fill-opacity:.55;letter-spacing:.08em}
 .v{font:500 13.5px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FFE3EE}
+.pr{font:700 13px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FF9EC0}.dim{fill-opacity:.6}.pk{fill:#FF9EC0;font-weight:700}.okk{font:700 12px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FF9EC0}
 .mut{font:500 11px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FFE3EE;fill-opacity:.55;letter-spacing:.2em}
 .nm{font:800 32px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FF9EC0;letter-spacing:.03em}
 .bar{font:500 12px 'JetBrains Mono',Consolas,Menlo,'Courier New',monospace;fill:#FFE3EE;fill-opacity:.6}
@@ -60,8 +61,6 @@
 <text x="192.0" y="426" text-anchor="middle" class="mut">DOT-MATRIX PORTRAIT · 1 PX = 1 DATA POINT</text>
 <text x="430" y="108" class="mut">// SUBJECT FILE 0x1D4H</text>
 <g class="nmtype" filter="url(#tglow)"><text x="430" y="144" class="nm">INDAH RAMADHANI</text></g>
-<text x="430" y="176" class="k">ROLE</text><g class="type" style="animation-delay:1.60s"><text x="558" y="176" class="v">Business Analyst · BizDev</text></g><text x="430" y="210" class="k">FOCUS</text><g class="type" style="animation-delay:2.05s"><text x="558" y="210" class="v">Data → Business Insight</text></g><text x="430" y="244" class="k">SIDE QUEST</text><g class="type" style="animation-delay:2.50s"><text x="558" y="244" class="v">Gamification that makes it fun</text></g><text x="430" y="278" class="k">BASE</text><g class="type" style="animation-delay:2.95s"><text x="558" y="278" class="v">Indonesia</text></g><text x="430" y="312" class="k">STATUS</text><g class="type" style="animation-delay:3.40s"><circle cx="564" cy="307" r="4.5" class="pulse"/><text x="576" y="312" class="v">Open to opportunities</text></g>
-<path d="M430 342v34" stroke="#FF9EC0" stroke-width="2"/>
-<text x="444" y="364" class="v" fill-opacity=".7" style="fill-opacity:.7">"Analyze like a skeptic. Build like a believer."</text>
+<g class="type" style="animation-delay:1.60s"><text x="430" y="186" class="pr">></text><text x="448" y="186" class="v dim">initializing scan…</text></g><g class="type" style="animation-delay:2.15s"><text x="430" y="214" class="pr">></text><text x="448" y="214" class="v">face detected</text><text x="562.7" y="214" class="okk">[ OK ]</text></g><g class="type" style="animation-delay:2.70s"><text x="430" y="242" class="pr">></text><text x="448" y="242" class="v">reading habits: curious · analytical · playful</text></g><g class="type" style="animation-delay:3.25s"><text x="430" y="270" class="pr">></text><text x="448" y="270" class="v">favorite move: messy data → clear decisions</text></g><g class="type" style="animation-delay:3.80s"><text x="430" y="298" class="pr">></text><text x="448" y="298" class="v">side effect: makes everything a little game</text></g><g class="type" style="animation-delay:4.35s"><text x="430" y="326" class="pr">></text><text x="448" y="326" class="v dim">warning: may turn your KPI into a quest</text></g><g class="type" style="animation-delay:4.90s"><text x="430" y="354" class="pr">></text><text x="448" y="354" class="v pk">result: friend found ♡</text></g>
 <rect x="1" y="1" width="898" height="438" rx="16" fill="url(#lines)" pointer-events="none"/>
 </svg>

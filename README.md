@@ -12,7 +12,7 @@
 
 ## <img src="assets/icons/star-pink.svg" height="30" align="top" alt=""> Player card
 
-<p align="center"><img src="assets/scan.svg" width="100%" alt="Indah Ramadhani scanned as a glowing pink dot-matrix portrait, next to a terminal-style profile: Business Analyst and BizDev, data to business insight, gamification side quest, based in Indonesia, open to opportunities."></p>
+<p align="center"><img src="assets/scan.svg" width="100%" alt="Indah Ramadhani scanned as a glowing pink dot-matrix portrait, next to a terminal scan log: face detected, curious, analytical and playful, turns messy data into clear decisions, makes everything a little game, result: friend found."></p>
 
 <p align="center"><img src="assets/player.svg" width="100%" alt="Player card. Class: Business Analyst and BizDev. Dual-class: Informatics and Management. Guild: CoreKind. Stats: Business Strategy 92, Data and BI 86, Product and UI/UX 82, Creative and 3D 78, Community 90, Game Dev 64."></p>
 

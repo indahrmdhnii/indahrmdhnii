@@ -136,15 +136,15 @@ def render(st):
 
 def readme_section(st):
     link = (f'https://github.com/{REPO}/issues/new?title=daisy%7Cpluck'
-            '&body=Just+press+%22Create%22+and+a+petal+will+be+plucked+in+about+a+minute+%F0%9F%8C%BC')
+            '&body=Just+press+%22Create%22+and+a+petal+will+be+plucked+in+about+a+minute+%E2%99%A1')
     rows = '\n'.join(f'| @{p["user"]} | {p["word"]} | {p["round"]} |' for p in st['plucks'][:5]) or '| be the first! | | |'
     top = sorted(st['players'].items(), key=lambda kv: (-kv[1], kv[0]))[:3]
-    medals = ['🥇', '🥈', '🥉']
+    medals = [f'<img src="assets/icons/{m}.svg" height="20" align="top" alt="{n}">' for m, n in (('medal-gold', '1st'), ('medal-silver', '2nd'), ('star-gold', '3rd'))]
     top_line = ' · '.join(f'{medals[i]} @{u} ({n})' for i, (u, n) in enumerate(top)) or 'nobody yet, the crown is waiting'
     return f'''<!-- DAISY:START -->
 <p align="center"><img src="assets/daisy.svg" width="100%" alt="Daisy game: round {st["round"]}, {st["left"]} of {st["petals"]} petals left"></p>
 
-<p align="center"><a href="{link}"><b>🌼 Pluck a petal</b></a> &nbsp;·&nbsp; it opens an issue, just press <i>Create</i> and the daisy updates in about a minute</p>
+<p align="center"><a href="{link}"><img src="assets/icons/daisy.svg" height="22" align="top" alt=""> <b>Pluck a petal</b></a> &nbsp;·&nbsp; it opens an issue, just press <i>Create</i> and the daisy updates in about a minute</p>
 
 | Recent plucks | Petal said | Round |
 |:--|:--|:--:|
@@ -166,9 +166,9 @@ if __name__ == '__main__':
     st = load()
     if len(sys.argv) > 2 and sys.argv[1] == 'pluck':
         word, ended = pluck(st, sys.argv[2])
-        msg = f'You plucked a petal and it said: **{word}** 🌼'
+        msg = f'You plucked a petal and it said: **{word}** ♡'
         if ended:
-            msg += f'\n\nThat was the last petal of round {ended["round"]}! The daisy says **{ended["result"]}** {"💖" if ended["result"] == "loves me" else "🥀"} A new daisy has bloomed.'
+            msg += f'\n\nThat was the last petal of round {ended["round"]}! The daisy says **{ended["result"]}** A new daisy has bloomed.'
         out = os.environ.get('GITHUB_OUTPUT')
         if out:
             with open(out, 'a') as f:

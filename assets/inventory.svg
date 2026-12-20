@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -64 1260 294" width="1260" height="294" role="img" aria-label="Inventory: skills and tools">
 <style>.t{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif} .m{font-family:'Courier New',Consolas,monospace;font-weight:700}</style>
 <rect x="-28" y="-62" width="1256" height="290" rx="24" fill="#FFF5F7" stroke="#EABEC3" stroke-width="3"/>
-<text x="0" y="-26" class="m" font-size="15" fill="#8B5A65" letter-spacing="2">🎒 INVENTORY · EQUIPPED SKILLS</text>
+<text x="0" y="-26" class="m" font-size="15" fill="#8B5A65" letter-spacing="2">◆ INVENTORY · EQUIPPED SKILLS</text>
 <text x="1200" y="-26" text-anchor="end" class="m" font-size="12.5" fill="#C2607A">23 / ∞ SLOTS</text>
 <text x="0" y="22" class="m" font-size="13" fill="#C2607A" letter-spacing="2">◆ BUSINESS</text><g transform="translate(170 0)"><rect width="190" height="34" rx="9" fill="#fff" stroke="#C2607A" stroke-width="2"/>
 <rect x="3" y="3" width="184" height="12" rx="6" fill="#C2607A" opacity=".10"/>

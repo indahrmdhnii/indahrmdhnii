@@ -35,7 +35,7 @@ jobs:
           git config user.name "daisy-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/daisy.svg game/daisy.json
-          git commit -q -m "🌼 @${PLAYER} plucked a petal"
+          git commit -q -m "daisy: ${PLAYER} plucked a petal"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
 
       - name: Reply and close the issue

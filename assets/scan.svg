@@ -58,10 +58,10 @@
 <rect class="beam" x="30" y="45" width="324" height="2.5" fill="#FF9EC0" filter="url(#glow)"/>
 </g>
 <text x="192.0" y="426" text-anchor="middle" class="mut">DOT-MATRIX PORTRAIT · 1 PX = 1 DATA POINT</text>
-<text x="430" y="82" class="mut">// SUBJECT FILE 0x1D4H</text>
-<g class="nmtype" filter="url(#tglow)"><text x="430" y="118" class="nm">INDAH RAMADHANI</text></g>
-<text x="430" y="150" class="k">ROLE</text><g class="type" style="animation-delay:1.60s"><text x="558" y="150" class="v">Business Analyst · BizDev</text></g><text x="430" y="184" class="k">FOCUS</text><g class="type" style="animation-delay:2.05s"><text x="558" y="184" class="v">Data → Business Insight</text></g><text x="430" y="218" class="k">SIDE QUEST</text><g class="type" style="animation-delay:2.50s"><text x="558" y="218" class="v">Gamification that makes it fun</text></g><text x="430" y="252" class="k">GUILD</text><g class="type" style="animation-delay:2.95s"><text x="558" y="252" class="v">CoreKind · co-founder</text></g><text x="430" y="286" class="k">BASE</text><g class="type" style="animation-delay:3.40s"><text x="558" y="286" class="v">Indonesia</text></g><text x="430" y="320" class="k">STATUS</text><g class="type" style="animation-delay:3.85s"><circle cx="564" cy="315" r="4.5" class="pulse"/><text x="576" y="320" class="v">Open to opportunities</text></g>
-<path d="M430 350v34" stroke="#FF9EC0" stroke-width="2"/>
-<text x="444" y="372" class="v" fill-opacity=".7" style="fill-opacity:.7">"Analyze like a skeptic. Build like a believer."</text>
+<text x="430" y="108" class="mut">// SUBJECT FILE 0x1D4H</text>
+<g class="nmtype" filter="url(#tglow)"><text x="430" y="144" class="nm">INDAH RAMADHANI</text></g>
+<text x="430" y="176" class="k">ROLE</text><g class="type" style="animation-delay:1.60s"><text x="558" y="176" class="v">Business Analyst · BizDev</text></g><text x="430" y="210" class="k">FOCUS</text><g class="type" style="animation-delay:2.05s"><text x="558" y="210" class="v">Data → Business Insight</text></g><text x="430" y="244" class="k">SIDE QUEST</text><g class="type" style="animation-delay:2.50s"><text x="558" y="244" class="v">Gamification that makes it fun</text></g><text x="430" y="278" class="k">BASE</text><g class="type" style="animation-delay:2.95s"><text x="558" y="278" class="v">Indonesia</text></g><text x="430" y="312" class="k">STATUS</text><g class="type" style="animation-delay:3.40s"><circle cx="564" cy="307" r="4.5" class="pulse"/><text x="576" y="312" class="v">Open to opportunities</text></g>
+<path d="M430 342v34" stroke="#FF9EC0" stroke-width="2"/>
+<text x="444" y="364" class="v" fill-opacity=".7" style="fill-opacity:.7">"Analyze like a skeptic. Build like a believer."</text>
 <rect x="1" y="1" width="898" height="438" rx="16" fill="url(#lines)" pointer-events="none"/>
 </svg>

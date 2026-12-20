@@ -43,15 +43,15 @@
 A daisy everyone plays together. Each visitor plucks **one petal**, and the **last petal of the round** decides the answer.
 
 <!-- DAISY:START -->
-<p align="center"><img src="assets/daisy.svg" width="100%" alt="Daisy game: round 1, 8 of 8 petals left"></p>
+<p align="center"><img src="assets/daisy.svg" width="100%" alt="Daisy game: round 1, 7 of 8 petals left"></p>
 
 <p align="center"><a href="https://github.com/indahrmdhnii/indahrmdhnii/issues/new?title=daisy%7Cpluck&body=Just+press+%22Create%22+and+a+petal+will+be+plucked+in+about+a+minute+%F0%9F%8C%BC"><b>🌼 Pluck a petal</b></a> &nbsp;·&nbsp; it opens an issue, just press <i>Create</i> and the daisy updates in about a minute</p>
 
 | Recent plucks | Petal said | Round |
 |:--|:--|:--:|
-| be the first! | | |
+| @indahrmdhnii | loves me | 1 |
 
-**Top pluckers:** nobody yet, the crown is waiting
+**Top pluckers:** 🥇 @indahrmdhnii (1)
 <!-- DAISY:END -->
 
 ## 🕹️ Arcade corner

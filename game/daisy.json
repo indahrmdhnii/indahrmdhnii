@@ -1,9 +1,18 @@
 {
  "round": 1,
  "petals": 8,
- "left": 8,
- "plucks": [],
- "players": {},
+ "left": 7,
+ "plucks": [
+  {
+   "user": "indahrmdhnii",
+   "word": "loves me",
+   "round": 1,
+   "date": "2026-12-20"
+  }
+ ],
+ "players": {
+  "indahrmdhnii": 1
+ },
  "history": [],
- "total": 0
+ "total": 1
 }

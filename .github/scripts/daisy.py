@@ -82,21 +82,22 @@ def render(st):
     W, H = 1200, 330
     cx, cy = 230, 165
     total, left = st['petals'], st['left']
-    # 3D clay daisy, same look as the daisy icon on indahworks.site
+    # same daisy as the Play Corner game on indahworks.site
+    k = 1.22  # scale of the 220px website flower
+    petal = (f'M{-19*k:.1f},{-52*k:.1f} A{19*k:.1f},{52*k:.1f} 0 0 1 {19*k:.1f},{-52*k:.1f} '
+             f'L{19*k:.1f},{-32*k:.1f} A{19*k:.1f},{32*k:.1f} 0 0 1 {-19*k:.1f},{-32*k:.1f} Z')
     live, ghost = '', ''
     for i in range(total):
         ang = i * 360 / total
-        el = f'<ellipse cx="{cx}" cy="{cy-62}" rx="21" ry="48" transform="rotate({ang:.1f} {cx} {cy})"'
         if i < total - left:  # already plucked: ghost outline
-            ghost += el + ' fill="none" stroke="#EABEC3" stroke-width="2.2" stroke-dasharray="5 6"/>'
+            ghost += f'<path d="{petal}" transform="translate({cx} {cy}) rotate({ang:.1f})" fill="none" stroke="#EABEC3" stroke-width="2" stroke-dasharray="5 6"/>'
         else:
-            live += el + ' fill="#FFFFFF"/>'
-    stem = (f'<path d="M{cx} {cy+30} C{cx-4} {cy+80} {cx-10} {cy+115} {cx-22} {H-6}" fill="none" stroke="#7DBE73" stroke-width="11" stroke-linecap="round"/>'
-            f'<path d="M{cx-12} {cy+118} C{cx-52} {cy+92} {cx-86} {cy+104} {cx-98} {cy+128} C{cx-62} {cy+142} {cx-30} {cy+136} {cx-12} {cy+118} Z" fill="#8CCB7E"/>')
-    art = f'{stem}<g class="sway">{live}<circle cx="{cx}" cy="{cy}" r="36" fill="#F6C453"/><circle cx="{cx-8}" cy="{cy-8}" r="21" fill="#FFD976"/></g>'
-    petals = (f'{ghost}<g stroke-linejoin="round" stroke-linecap="round">'
-              f'<g stroke="#F3D9DF" stroke-width="10" filter="url(#lift)">{art}</g>'
-              f'<g filter="url(#clay)">{art}</g></g>')
+            live += (f'<g transform="translate({cx} {cy}) rotate({ang:.1f})" filter="url(#pshadow)">'
+                     f'<path d="{petal}" fill="url(#pfill)" stroke="#F1CFD7" stroke-width="1.4"/>'
+                     f'<path d="{petal}" fill="url(#pshade)"/></g>')
+    petals = (f'{ghost}<g class="sway">{live}'
+              f'<circle cx="{cx}" cy="{cy}" r="{28*k:.1f}" fill="url(#cfill)" filter="url(#cshadow)"/>'
+              f'<circle cx="{cx}" cy="{cy}" r="{28*k:.1f}" fill="url(#cshade)"/></g>')
     nxt = 'loves me' if (total - left) % 2 == 0 else 'loves me not'
     last = st['plucks'][0] if st['plucks'] else None
     last_line = (f'Last pluck: @{last["user"]} → “{last["word"]}”' if last else 'No petals plucked yet. Be the first!')
@@ -109,25 +110,14 @@ def render(st):
 .sway{{transform-origin:{cx}px {cy}px;animation:sw 4s ease-in-out infinite}} @keyframes sw{{0%,100%{{transform:rotate(0)}}50%{{transform:rotate(2.5deg)}}}}
 .beat{{transform-origin:center;transform-box:fill-box;animation:bt 1.6s ease-in-out infinite}} @keyframes bt{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.12)}}}}
 </style>
-<defs><filter id="clay" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
-<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="bump"/>
-<feSpecularLighting in="bump" surfaceScale="5" specularConstant="0.9" specularExponent="38" lighting-color="#ffffff" result="spec"><feDistantLight azimuth="225" elevation="48"/></feSpecularLighting>
-<feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn"/>
-<feOffset in="SourceAlpha" dx="-2.2" dy="-2.8" result="up"/>
-<feComposite in="SourceAlpha" in2="up" operator="out" result="rim"/>
-<feGaussianBlur in="rim" stdDeviation="1.6" result="rimBlur"/>
-<feFlood flood-color="#3A1F2A" flood-opacity="0.38"/>
-<feComposite in2="rimBlur" operator="in" result="shade0"/>
-<feComposite in="shade0" in2="SourceAlpha" operator="in" result="shade"/>
-<feComposite in="SourceGraphic" in2="specIn" operator="arithmetic" k1="0" k2="1" k3="0.75" k4="0" result="lit"/>
-<feMerge><feMergeNode in="lit"/><feMergeNode in="shade"/></feMerge></filter>
-<filter id="lift" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dy="4" result="o"/>
-<feFlood flood-color="#8B5A65" flood-opacity="0.35"/><feComposite in2="o" operator="in" result="drop"/>
-<feSpecularLighting in="b" surfaceScale="3" specularConstant="0.5" specularExponent="12" lighting-color="#ffffff" result="s"><feDistantLight azimuth="225" elevation="55"/></feSpecularLighting>
-<feComposite in="s" in2="SourceAlpha" operator="in" result="sIn"/>
-<feComposite in="SourceGraphic" in2="sIn" operator="arithmetic" k2="1" k3="0.4" result="lit"/>
-<feMerge><feMergeNode in="drop"/><feMergeNode in="lit"/></feMerge></filter></defs>
+<defs>
+<radialGradient id="pfill" cx=".4" cy=".25" r=".9"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6E3E8"/></radialGradient>
+<linearGradient id="pshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".12" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#C88B95" stop-opacity="0"/><stop offset="1" stop-color="#C88B95" stop-opacity=".25"/></linearGradient>
+<radialGradient id="cfill" cx=".38" cy=".32" r=".7"><stop offset="0" stop-color="#FFE9A3"/><stop offset=".55" stop-color="#F6C453"/><stop offset="1" stop-color="#E0A93B"/></radialGradient>
+<linearGradient id="cshade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#A06414" stop-opacity="0"/><stop offset="1" stop-color="#A06414" stop-opacity=".3"/></linearGradient>
+<filter id="pshadow" x="-40%" y="-20%" width="180%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#8B5A65" flood-opacity=".18"/></filter>
+<filter id="cshadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#8B5A65" flood-opacity=".25"/></filter>
+</defs>
 <rect x="1.5" y="1.5" width="{W-3}" height="{H-3}" rx="26" fill="#FFF5F7" stroke="#EABEC3" stroke-width="3"/>
 {petals}
 <g transform="translate(420 62)">

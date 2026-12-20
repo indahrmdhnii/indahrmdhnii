@@ -8,9 +8,13 @@
   <a href="https://www.linkedin.com/in/indahrmadh"><img src="assets/btn-linkedin.svg" height="46" alt="Connect on LinkedIn"></a>
 </p>
 
+<p align="center"><img src="assets/ledboard.svg" width="100%" alt="Pink LED board scrolling: Hi, I'm Indah. Data times business insight. Gamification. Open to opportunities."></p>
+
 <p align="center"><sub>♡ welcome, traveler! this profile is a tiny game: check the quests, collect the achievements, and don't leave before plucking a petal ♡</sub></p>
 
 ## <img src="assets/icons/star-pink.svg" height="30" align="top" alt=""> Player card
+
+<p align="center"><img src="assets/scan.svg" width="100%" alt="Indah Ramadhani scanned as a glowing pink dot-matrix portrait, next to a terminal-style profile: Business Analyst and BizDev, data to business insight, gamification side quest, CoreKind co-founder, based in Indonesia, open to opportunities."></p>
 
 <p align="center"><img src="assets/player.svg" width="100%" alt="Player card. Class: Business Analyst and BizDev. Dual-class: Informatics and Management. Guild: CoreKind. Stats: Business Strategy 92, Data and BI 86, Product and UI/UX 82, Creative and 3D 78, Community 90, Game Dev 64."></p>
 

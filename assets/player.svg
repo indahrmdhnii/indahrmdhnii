@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Player card and character stats">
+<style>.t{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif} .m{font-family:'Courier New',Consolas,monospace;font-weight:700}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.xp{transform-box:fill-box;transform-origin:left;animation:xp 3.5s ease-in-out infinite alternate}
+@keyframes xp{from{transform:scaleX(.62)}to{transform:scaleX(.8)}}
+.shine{animation:sh 3s ease-in-out infinite} @keyframes sh{0%{transform:translateX(-80px)}60%,100%{transform:translateX(520px)}}
+</style>
+<defs><clipPath id="xpc"><rect x="0" y="0" width="470" height="18" rx="9"/></clipPath></defs>
+<rect x="1.5" y="1.5" width="568" height="377" rx="24" fill="#fff" stroke="#EABEC3" stroke-width="3"/>
+<rect x="630" y="1.5" width="568" height="377" rx="24" fill="#fff" stroke="#EABEC3" stroke-width="3"/>
+<g transform="translate(40 44)">
+  <text class="m" font-size="15" fill="#8B5A65" letter-spacing="2">♡ PLAYER CARD</text>
+  <text x="0" y="64" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">CLASS</text><text x="128" y="64" class="t" font-size="16" font-weight="600" fill="#4E3945">Business Analyst · BizDev</text><text x="0" y="100" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">DUAL-CLASS</text><text x="128" y="100" class="t" font-size="16" font-weight="600" fill="#4E3945">Informatics × Management</text><text x="0" y="136" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">GUILD</text><text x="128" y="136" class="t" font-size="16" font-weight="600" fill="#4E3945">CoreKind (Co-Founder)</text><text x="0" y="172" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">BASE</text><text x="128" y="172" class="t" font-size="16" font-weight="600" fill="#4E3945">Jakarta, Indonesia</text><text x="0" y="208" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">LANGUAGES</text><text x="128" y="208" class="t" font-size="16" font-weight="600" fill="#4E3945">Indonesian · English</text><text x="0" y="244" class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">STATUS</text><text x="128" y="244" class="t" font-size="16" font-weight="600" fill="#4E3945">Open to BA · BI · BizDev roles</text>
+  <g transform="translate(0 290)">
+    <text class="m" font-size="12.5" fill="#C2607A" letter-spacing="1">XP → NEXT LEVEL: BI MASTERY</text>
+    <g transform="translate(0 12)" clip-path="url(#xpc)"><rect width="470" height="18" rx="9" fill="#F6E4E9"/>
+      <rect width="470" height="18" rx="9" fill="#C2607A" class="xp"/><rect x="0" y="0" width="60" height="18" fill="#fff" opacity=".35" class="shine"/></g>
+  </g>
+</g>
+<g transform="translate(670 44)">
+  <text class="m" font-size="15" fill="#8B5A65" letter-spacing="2">✦ CHARACTER STATS</text>
+  <g transform="translate(0 4)"><text x="0" y="70" class="t" font-size="15" font-weight="600" fill="#4E3945">Business Strategy</text>
+<text x="520" y="70" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 92</text>
+<rect x="185" y="57" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="57" width="266.8" height="14" rx="7" fill="#C2607A" class="grow" style="animation-delay:0.00s"/>
+<rect x="190" y="59" width="252.8" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.00s"/><text x="0" y="110" class="t" font-size="15" font-weight="600" fill="#4E3945">Data &amp; BI</text>
+<text x="520" y="110" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 86</text>
+<rect x="185" y="97" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="97" width="249.4" height="14" rx="7" fill="#E07A97" class="grow" style="animation-delay:0.15s"/>
+<rect x="190" y="99" width="235.4" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.15s"/><text x="0" y="150" class="t" font-size="15" font-weight="600" fill="#4E3945">Product &amp; UI/UX</text>
+<text x="520" y="150" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 82</text>
+<rect x="185" y="137" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="137" width="237.8" height="14" rx="7" fill="#E8A0B4" class="grow" style="animation-delay:0.30s"/>
+<rect x="190" y="139" width="223.8" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.30s"/><text x="0" y="190" class="t" font-size="15" font-weight="600" fill="#4E3945">Creative &amp; 3D</text>
+<text x="520" y="190" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 78</text>
+<rect x="185" y="177" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="177" width="226.2" height="14" rx="7" fill="#D98BA8" class="grow" style="animation-delay:0.45s"/>
+<rect x="190" y="179" width="212.2" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.45s"/><text x="0" y="230" class="t" font-size="15" font-weight="600" fill="#4E3945">Community</text>
+<text x="520" y="230" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 90</text>
+<rect x="185" y="217" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="217" width="261.0" height="14" rx="7" fill="#C9799A" class="grow" style="animation-delay:0.60s"/>
+<rect x="190" y="219" width="247.0" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.60s"/><text x="0" y="270" class="t" font-size="15" font-weight="600" fill="#4E3945">Game Dev (side quest)</text>
+<text x="520" y="270" class="m" font-size="14" fill="#8B5A65" text-anchor="end">LV 64</text>
+<rect x="185" y="257" width="290" height="14" rx="7" fill="#F6E4E9"/>
+<rect x="185" y="257" width="185.6" height="14" rx="7" fill="#F6C453" class="grow" style="animation-delay:0.75s"/>
+<rect x="190" y="259" width="171.6" height="4" rx="2" fill="#fff" opacity=".45" class="grow" style="animation-delay:0.75s"/></g>
+</g>
+</svg>

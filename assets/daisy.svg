@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Daisy with 8 of 8 petals left">
+<style>
+.t{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif} .m{font-family:'Courier New',Consolas,monospace;font-weight:700}
+.sway{transform-origin:230px 165px;animation:sw 4s ease-in-out infinite} @keyframes sw{0%,100%{transform:rotate(0)}50%{transform:rotate(2.5deg)}}
+.beat{transform-origin:center;transform-box:fill-box;animation:bt 1.6s ease-in-out infinite} @keyframes bt{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+</style>
+<rect x="1.5" y="1.5" width="1197" height="327" rx="26" fill="#FFF5F7" stroke="#EABEC3" stroke-width="3"/>
+<path d="M230,205 C240,275 205,295 220,330" stroke="#8DBF8B" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="sway" style="animation-delay:0.00s"><path d="M230.0,147.0 Q260.0,97.8 230.0,53.0 Q200.0,97.8 230.0,147.0Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M230.0,147.0 Q239.0,109.8 230.0,73.0 Q221.0,109.8 230.0,147.0Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:0.18s"><path d="M242.7,152.3 Q298.7,138.7 309.2,85.8 Q256.3,96.3 242.7,152.3Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M242.7,152.3 Q275.4,132.3 295.1,99.9 Q262.7,119.6 242.7,152.3Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:0.36s"><path d="M248.0,165.0 Q297.2,195.0 342.0,165.0 Q297.2,135.0 248.0,165.0Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M248.0,165.0 Q285.2,174.0 322.0,165.0 Q285.2,156.0 248.0,165.0Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:0.54s"><path d="M242.7,177.7 Q256.3,233.7 309.2,244.2 Q298.7,191.3 242.7,177.7Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M242.7,177.7 Q262.7,210.4 295.1,230.1 Q275.4,197.7 242.7,177.7Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:0.72s"><path d="M230.0,183.0 Q200.0,232.2 230.0,277.0 Q260.0,232.2 230.0,183.0Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M230.0,183.0 Q221.0,220.2 230.0,257.0 Q239.0,220.2 230.0,183.0Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:0.90s"><path d="M217.3,177.7 Q161.3,191.3 150.8,244.2 Q203.7,233.7 217.3,177.7Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M217.3,177.7 Q184.6,197.7 164.9,230.1 Q197.3,210.4 217.3,177.7Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:1.08s"><path d="M212.0,165.0 Q162.8,135.0 118.0,165.0 Q162.8,195.0 212.0,165.0Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M212.0,165.0 Q174.8,156.0 138.0,165.0 Q174.8,174.0 212.0,165.0Z" fill="#FDE6EC" opacity=".9"/></g><g class="sway" style="animation-delay:1.26s"><path d="M217.3,152.3 Q203.7,96.3 150.8,85.8 Q161.3,138.7 217.3,152.3Z" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/><path d="M217.3,152.3 Q197.3,119.6 164.9,99.9 Q184.6,132.3 217.3,152.3Z" fill="#FDE6EC" opacity=".9"/></g>
+<circle cx="230" cy="165" r="34" fill="#F6C453"/><circle cx="221" cy="155" r="10" fill="#FFE08A"/>
+<circle cx="230" cy="165" r="34" fill="none" stroke="#E0A93B" stroke-width="3"/>
+<g transform="translate(420 62)">
+  <text class="m" font-size="15" fill="#C2607A" letter-spacing="2">ROUND 1 · 8 / 8 PETALS LEFT</text>
+  <text y="62" class="t" font-size="40" font-weight="800" fill="#4E3945">Next petal says:</text>
+  <text y="112" class="t" font-size="40" font-weight="800" fill="#C2607A">“loves me” <tspan class="beat" fill="#C2607A">♥</tspan></text>
+  <text y="160" class="t" font-size="18" fill="#8B5A65">No petals plucked yet. Be the first!</text>
+  <text y="190" class="t" font-size="16" fill="#8B5A65" font-style="italic">Every round has 5 to 9 petals. The last one decides.</text>
+  <text y="236" class="m" font-size="13" fill="#C2607A">0 PETALS PLUCKED BY 0 PLAYERS SO FAR</text>
+</g>
+</svg>

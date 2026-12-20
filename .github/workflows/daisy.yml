@@ -1,0 +1,50 @@
+name: Daisy game
+
+# "Loves me, loves me not": anyone can open an issue titled `daisy|pluck`
+# to pluck one petal. This workflow updates the daisy, the README and replies.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daisy-game
+  cancel-in-progress: false
+
+jobs:
+  pluck:
+    if: startsWith(github.event.issue.title, 'daisy|pluck')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pluck a petal
+        id: game
+        env:
+          PLAYER: ${{ github.event.issue.user.login }}
+        run: python3 .github/scripts/daisy.py pluck "$PLAYER"
+
+      - name: Save the daisy
+        env:
+          PLAYER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "daisy-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/daisy.svg game/daisy.json
+          git commit -q -m "🌼 @${PLAYER} plucked a petal"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+
+      - name: Reply and close the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MSG: ${{ steps.game.outputs.message }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body "$MSG
+
+          Thanks for playing! Check the daisy on the [profile](https://github.com/${GITHUB_REPOSITORY_OWNER}) ♡"
+          gh issue close "$NUM" --repo "$GITHUB_REPOSITORY"

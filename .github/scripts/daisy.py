@@ -82,15 +82,21 @@ def render(st):
     W, H = 1200, 330
     cx, cy = 230, 165
     total, left = st['petals'], st['left']
-    petals = ''
+    # 3D clay daisy, same look as the daisy icon on indahworks.site
+    live, ghost = '', ''
     for i in range(total):
-        ang = -90 + i * 360 / total
-        d = petal_path(cx, cy, ang, 112, 30)
+        ang = i * 360 / total
+        el = f'<ellipse cx="{cx}" cy="{cy-62}" rx="21" ry="48" transform="rotate({ang:.1f} {cx} {cy})"'
         if i < total - left:  # already plucked: ghost outline
-            petals += f'<path d="{d}" fill="none" stroke="#EABEC3" stroke-width="2" stroke-dasharray="5 6" opacity=".8"/>'
+            ghost += el + ' fill="none" stroke="#EABEC3" stroke-width="2.2" stroke-dasharray="5 6"/>'
         else:
-            petals += (f'<g class="sway" style="animation-delay:{i*.18:.2f}s"><path d="{d}" fill="#fff" stroke="#EABEC3" stroke-width="2.5"/>'
-                       f'<path d="{petal_path(cx, cy, ang, 92, 9)}" fill="#FDE6EC" opacity=".9"/></g>')
+            live += el + ' fill="#FFFFFF"/>'
+    stem = (f'<path d="M{cx} {cy+30} C{cx-4} {cy+80} {cx-10} {cy+115} {cx-22} {H-6}" fill="none" stroke="#7DBE73" stroke-width="11" stroke-linecap="round"/>'
+            f'<path d="M{cx-12} {cy+118} C{cx-52} {cy+92} {cx-86} {cy+104} {cx-98} {cy+128} C{cx-62} {cy+142} {cx-30} {cy+136} {cx-12} {cy+118} Z" fill="#8CCB7E"/>')
+    art = f'{stem}<g class="sway">{live}<circle cx="{cx}" cy="{cy}" r="36" fill="#F6C453"/><circle cx="{cx-8}" cy="{cy-8}" r="21" fill="#FFD976"/></g>'
+    petals = (f'{ghost}<g stroke-linejoin="round" stroke-linecap="round">'
+              f'<g stroke="#F3D9DF" stroke-width="10" filter="url(#lift)">{art}</g>'
+              f'<g filter="url(#clay)">{art}</g></g>')
     nxt = 'loves me' if (total - left) % 2 == 0 else 'loves me not'
     last = st['plucks'][0] if st['plucks'] else None
     last_line = (f'Last pluck: @{last["user"]} → “{last["word"]}”' if last else 'No petals plucked yet. Be the first!')
@@ -103,11 +109,27 @@ def render(st):
 .sway{{transform-origin:{cx}px {cy}px;animation:sw 4s ease-in-out infinite}} @keyframes sw{{0%,100%{{transform:rotate(0)}}50%{{transform:rotate(2.5deg)}}}}
 .beat{{transform-origin:center;transform-box:fill-box;animation:bt 1.6s ease-in-out infinite}} @keyframes bt{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.12)}}}}
 </style>
+<defs><filter id="clay" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="bump"/>
+<feSpecularLighting in="bump" surfaceScale="5" specularConstant="0.9" specularExponent="38" lighting-color="#ffffff" result="spec"><feDistantLight azimuth="225" elevation="48"/></feSpecularLighting>
+<feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn"/>
+<feOffset in="SourceAlpha" dx="-2.2" dy="-2.8" result="up"/>
+<feComposite in="SourceAlpha" in2="up" operator="out" result="rim"/>
+<feGaussianBlur in="rim" stdDeviation="1.6" result="rimBlur"/>
+<feFlood flood-color="#3A1F2A" flood-opacity="0.38"/>
+<feComposite in2="rimBlur" operator="in" result="shade0"/>
+<feComposite in="shade0" in2="SourceAlpha" operator="in" result="shade"/>
+<feComposite in="SourceGraphic" in2="specIn" operator="arithmetic" k1="0" k2="1" k3="0.75" k4="0" result="lit"/>
+<feMerge><feMergeNode in="lit"/><feMergeNode in="shade"/></feMerge></filter>
+<filter id="lift" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dy="4" result="o"/>
+<feFlood flood-color="#8B5A65" flood-opacity="0.35"/><feComposite in2="o" operator="in" result="drop"/>
+<feSpecularLighting in="b" surfaceScale="3" specularConstant="0.5" specularExponent="12" lighting-color="#ffffff" result="s"><feDistantLight azimuth="225" elevation="55"/></feSpecularLighting>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="sIn"/>
+<feComposite in="SourceGraphic" in2="sIn" operator="arithmetic" k2="1" k3="0.4" result="lit"/>
+<feMerge><feMergeNode in="drop"/><feMergeNode in="lit"/></feMerge></filter></defs>
 <rect x="1.5" y="1.5" width="{W-3}" height="{H-3}" rx="26" fill="#FFF5F7" stroke="#EABEC3" stroke-width="3"/>
-<path d="M{cx},{cy+40} C{cx+10},{cy+110} {cx-25},{cy+130} {cx-10},{H}" stroke="#8DBF8B" stroke-width="7" fill="none" stroke-linecap="round"/>
 {petals}
-<circle cx="{cx}" cy="{cy}" r="34" fill="#F6C453"/><circle cx="{cx-9}" cy="{cy-10}" r="10" fill="#FFE08A"/>
-<circle cx="{cx}" cy="{cy}" r="34" fill="none" stroke="#E0A93B" stroke-width="3"/>
 <g transform="translate(420 62)">
   <text class="m" font-size="15" fill="#C2607A" letter-spacing="2">ROUND {st["round"]} · {left} / {total} PETALS LEFT</text>
   <text y="62" class="t" font-size="40" font-weight="800" fill="#4E3945">Next petal says:</text>

@@ -20,7 +20,6 @@
 
 | | Quest | My role | Status | Reward |
 |:-:|:--|:--|:--|:--|
-| <img src="assets/logos/corekind.svg" width="28" alt=""> | **[CoreKind](https://corekind.io)**: a sociotech company. Elevate technology, scale kindness | Co-Founder | <img src="assets/status-main.svg" height="22" alt="Main quest"> | +∞ XP Purpose |
 | <img src="assets/logos/writeen.svg" width="28" alt=""> | **[Writeen](https://writeen.id)**: all-in-one literacy media for Indonesia's youth | UI Designer → Head of Creative | <img src="assets/status-live.svg" height="22" alt="Live"> | P2MW 2024 · KMI Expo finalist |
 | <img src="assets/logos/businessinsight.png" width="28" alt=""> | **[Business Insight](https://indahworks.site/business-insight/)**: BI dashboard + RFM segments for UMKM, just upload a CSV | BI Analyst & Product Developer | <img src="assets/status-live.svg" height="22" alt="Live"> | +XP Data & BI |
 | <img src="assets/logos/petalpals.png" width="28" alt=""> | **[Petal Pals](https://indahworks.site/petal-pals/)**: a cozy 3D virtual-friend game in the browser | Game Designer & Developer | <img src="assets/status-live.svg" height="22" alt="Live"> | +XP Game Dev |
